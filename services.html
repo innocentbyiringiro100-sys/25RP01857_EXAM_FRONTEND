@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find a Verified Pro – Umwuga</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>Umwuga</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html" data-i18n="about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="services.html" class="active" data-i18n="find_pro"><i class="fas fa-user-check"></i> Find a Pro</a></li>
+                <li><a href="gallery.html" data-i18n="gallery"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="blog.html" data-i18n="blog"><i class="fas fa-newspaper"></i> Blog</a></li>
+                <li><a href="contact.html" data-i18n="contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+            <select id="language-select" class="language-select">
+                <option value="en">EN</option>
+                <option value="rw">RW</option>
+                <option value="fr">FR</option>
+                <option value="sw">SW</option>
+                <option value="zh">ZH</option>
+            </select>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="services-header">
+            <h1 data-i18n="find_pro_title">Find a Verified Professional</h1>
+            <p data-i18n="find_pro_subtitle">Filter by trade, district, or show only RTQF‑certified experts.</p>
+        </section>
+
+        <!-- Filter Controls -->
+        <div class="filter-controls">
+            <div class="filter-group">
+                <label for="tradeFilter" data-i18n="trade">Trade</label>
+                <select id="tradeFilter">
+                    <option value="" data-i18n="all_trades">All Trades</option>
+                    <option value="plumber" data-i18n="plumber">Plumber</option>
+                    <option value="electrician" data-i18n="electrician">Electrician</option>
+                    <option value="mason" data-i18n="mason">Mason</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="districtFilter" data-i18n="district">District</label>
+                <select id="districtFilter">
+                    <option value="" data-i18n="all_districts">All Districts</option>
+                    <option value="gasabo">Gasabo</option>
+                    <option value="kicukiro">Kicukiro</option>
+                    <option value="nyarugenge">Nyarugenge</option>
+                </select>
+            </div>
+            <div class="filter-group checkbox-group">
+                <input type="checkbox" id="verifiedCheckbox">
+                <label for="verifiedCheckbox" data-i18n="show_verified">Show only RTQF Verified</label>
+            </div>
+            <div class="filter-actions">
+                <button id="applyFilterBtn" class="btn-primary" data-i18n="apply"><i class="fas fa-filter"></i> Apply</button>
+                <button id="resetFilterBtn" class="btn-secondary" data-i18n="reset"><i class="fas fa-undo-alt"></i> Reset</button>
+            </div>
+        </div>
+
+        <!-- Technician Grid -->
+        <div class="tech-grid" id="techGrid">
+            <!-- Dynamically rendered by JavaScript -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <!-- Quick Links Section -->
+            <div class="footer-section">
+                <h3 data-i18n="footer_quick_links">Quick Links</h3>
+                <ul>
+                    <li><a href="index.html" data-i18n="home">Home</a></li>
+                    <li><a href="about.html" data-i18n="about">About Us</a></li>
+                    <li><a href="services.html" data-i18n="find_pro">Find a Pro</a></li>
+                    <li><a href="blog.html" data-i18n="blog">Blog</a></li>
+                    <li><a href="gallery.html" data-i18n="gallery">Gallery</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Section -->
+            <div class="footer-section">
+                <h3 data-i18n="footer_services">Services</h3>
+                <ul>
+                    <li><a href="services.html" data-i18n="plumber">Plumbing</a></li>
+                    <li><a href="services.html" data-i18n="electrician">Electrical</a></li>
+                    <li><a href="services.html" data-i18n="mason">Masonry</a></li>
+                    <li><a href="services.html" data-i18n="all_trades">All Trades</a></li>
+                    <li><a href="about.html" data-i18n="footer_verification">RTQF Verified</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info Section -->
+            <div class="footer-section">
+                <h3 data-i18n="footer_contact">Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_location">Kigali, Rwanda</span></p>
+                <p><i class="fas fa-phone"></i> <a href="tel:+250788123456">+250 788 123 456</a></p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:info@umwuga.rw">info@umwuga.rw</a></p>
+                <p><i class="fas fa-clock"></i> <span data-i18n="footer_available">Available 24/7</span></p>
+            </div>
+
+            <!-- Business Hours Section -->
+            <div class="footer-section">
+                <h3 data-i18n="footer_hours">Business Hours</h3>
+                <p><strong data-i18n="footer_weekdays">Mon-Fri:</strong> 8:00 AM - 6:00 PM</p>
+                <p><strong data-i18n="footer_saturday">Saturday:</strong> 9:00 AM - 4:00 PM</p>
+                <p><strong data-i18n="footer_sunday">Sunday:</strong> <span data-i18n="footer_closed">Closed</span></p>
+                <p style="margin-top: 0.8rem; font-size: 0.9rem; opacity: 0.9;" data-i18n="footer_emergency_24">Emergency: Available 24/7</p>
+            </div>
+
+            <!-- Newsletter & Social Section -->
+            <div class="footer-section">
+                <h3 data-i18n="footer_newsletter">Newsletter</h3>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="Your email" data-i18n="footer_email_placeholder" required>
+                    <button type="submit" data-i18n="footer_subscribe">Subscribe</button>
+                </form>
+                <p style="margin-top: 1.5rem; font-weight: 600; margin-bottom: 0.8rem;" data-i18n="footer_follow_us">Follow Us</p>
+                <div class="social-links">
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p data-i18n="footer_text">&copy; 2026 Umwuga. Connecting Rwanda with Trusted Skills.</p>
+                <div class="footer-legal-links">
+                    <a href="#" data-i18n="footer_privacy">Privacy Policy</a>
+                    <span class="separator">•</span>
+                    <a href="#" data-i18n="footer_terms">Terms & Conditions</a>
+                    <span class="separator">•</span>
+                    <a href="#" data-i18n="footer_cookies">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
